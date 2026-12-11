@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" fill="none">
+  <defs>
+    <linearGradient id="card-one" x1="20" y1="0" x2="300" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16172B"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="card-two" x1="350" y1="0" x2="660" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17172D"/>
+      <stop offset="1" stop-color="#101A24"/>
+    </linearGradient>
+    <linearGradient id="card-three" x1="680" y1="0" x2="980" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121A2B"/>
+      <stop offset="1" stop-color="#0D1D20"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="318" height="218" rx="18" fill="url(#card-one)" stroke="#A78BFA" stroke-opacity=".42" stroke-width="1.5"/>
+  <rect x="341" y="1" width="318" height="218" rx="18" fill="url(#card-two)" stroke="#818CF8" stroke-opacity=".42" stroke-width="1.5"/>
+  <rect x="681" y="1" width="318" height="218" rx="18" fill="url(#card-three)" stroke="#34D399" stroke-opacity=".42" stroke-width="1.5"/>
+
+  <circle cx="42" cy="43" r="17" fill="#8B5CF6" fill-opacity=".2"/>
+  <path d="M37 34h10l-5 8 5 9H37l5-9-5-8Z" fill="#C4B5FD"/>
+  <text x="70" y="47" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">01  /  DESIGN SYSTEMS</text>
+  <text x="28" y="105" fill="#F3F4F6" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Interface Lab</text>
+  <text x="28" y="137" fill="#C0C9D8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Themes, tokens &amp; reusable UI</text>
+  <text x="28" y="178" fill="#9AA6BC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">REACT  ·  TYPESCRIPT  ·  CSS</text>
+
+  <circle cx="382" cy="43" r="17" fill="#6366F1" fill-opacity=".22"/>
+  <path d="M382 31c-6 0-10 4-10 10 0 7 10 16 10 16s10-9 10-16c0-6-4-10-10-10Zm0 14a4 4 0 1 1 0-8 4 4 0 0 1 0 8Z" fill="#A5B4FC"/>
+  <text x="410" y="47" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">02  /  CROSS-PLATFORM</text>
+  <text x="368" y="105" fill="#F3F4F6" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">KinoVault</text>
+  <text x="368" y="137" fill="#C0C9D8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Discover &amp; track what to watch</text>
+  <text x="368" y="178" fill="#9AA6BC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">DESKTOP  ·  ANDROID  ·  WEB</text>
+
+  <circle cx="722" cy="43" r="17" fill="#10B981" fill-opacity=".18"/>
+  <path d="m716 36-7 7 7 7m12-14 7 7-7 7m-3-18-6 22" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="750" y="47" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">03  /  TOOLKIT</text>
+  <text x="708" y="105" fill="#F3F4F6" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Frontend craft</text>
+  <text x="708" y="137" fill="#C0C9D8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">From idea to polished experience</text>
+  <text x="708" y="178" fill="#9AA6BC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">TYPESCRIPT  ·  REACT  ·  VITE</text>
+</svg>
