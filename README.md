@@ -46,7 +46,7 @@ My interests move between interface design, frontend development, photography, a
 
 ## Find me
 
-[GitHub](https://github.com/xyzleonn) · [Portfolio](https://xyzleonn.github.io/portfolio-site/) · Discord: **sovair**
+[GitHub](https://github.com/xyzleonn) · [Portfolio](https://xyzleonn.github.io/) · [Discord](https://discord.com/users/903244927503331348) · `sovair`
 
 <div align="center">
   <sub>Made with curiosity in Cologne.</sub>
