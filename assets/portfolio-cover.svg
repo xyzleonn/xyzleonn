@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="0" x2="1130" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172127"/>
+      <stop offset=".55" stop-color="#0D1215"/>
+      <stop offset="1" stop-color="#1B252B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 240 -300 0 938 178)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9FC5DF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#9FC5DF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="812" y1="93" x2="1017" y2="318" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FAFD"/>
+      <stop offset=".23" stop-color="#8FAFC5"/>
+      <stop offset=".48" stop-color="#E9F3F8"/>
+      <stop offset=".68" stop-color="#526D81"/>
+      <stop offset=".86" stop-color="#D8E9F3"/>
+      <stop offset="1" stop-color="#7693A8"/>
+    </linearGradient>
+    <filter id="shadow" x="758" y="52" width="314" height="320" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="27" stroke="#E3EEF4" stroke-opacity=".13" stroke-width="2"/>
+  <path d="M66 74h24" stroke="#A9C6DA" stroke-width="2"/>
+  <text x="104" y="80" fill="#AEBBC2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2.2">INDEPENDENT CREATIVE DEVELOPER · COLOGNE, DE</text>
+  <text x="64" y="209" fill="#F0F3F4" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="600" letter-spacing="-5">Leon<tspan fill="#A9C6DA">.</tspan></text>
+  <text x="68" y="258" fill="#D1DADD" font-family="Arial, Helvetica, sans-serif" font-size="23">Shaping digital artifacts, with feeling.</text>
+  <text x="68" y="326" fill="#89979E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.7">DESIGN  /  CODE  /  PHOTOGRAPHY  /  GFX</text>
+  <ellipse cx="914" cy="304" rx="119" ry="25" fill="#000" fill-opacity=".38" filter="url(#shadow)"/>
+  <circle cx="914" cy="207" r="121" fill="#A7C9E0" fill-opacity=".04" stroke="#B6D1E2" stroke-opacity=".18"/>
+  <circle cx="914" cy="207" r="91" fill="#A7C9E0" fill-opacity=".055" stroke="#B6D1E2" stroke-opacity=".2"/>
+  <g transform="rotate(-8 914 207)" stroke="#F0F8FC" stroke-opacity=".72" stroke-width="2">
+    <path d="M837 130h41v20h22v20h-20v20h-22v21h-21v-22h21v-20h20v-20h-41z" fill="url(#chrome)"/>
+    <path d="M927 130h41v41h-21v20h-20v20h-22v-21h21v-20h20v-20h-19z" fill="url(#chrome)"/>
+    <path d="M837 222h21v-20h21v21h20v20h20v21h-41v-20h-21v-21h-20z" fill="url(#chrome)"/>
+    <path d="M928 222h20v-21h21v21h-20v21h-21v20h-41v-21h41z" fill="url(#chrome)"/>
+  </g>
+  <text x="1067" y="370" text-anchor="end" fill="#8C9BA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">PORTFOLIO / 001</text>
+</svg>
