@@ -2,10 +2,10 @@
   <img src="assets/portfolio-cover.svg" alt="Leon — creative developer in Cologne" width="100%" />
 
   <p>
-    <a href="https://xyzleonn.github.io/portfolio-site/">Portfolio</a>
-    · <a href="https://xyzleonn.github.io/portfolio-site/photography/">Photography</a>
-    · <a href="https://xyzleonn.github.io/portfolio-site/vibecoding/">Vibecoding</a>
-    · <a href="https://xyzleonn.github.io/portfolio-site/gfx/">GFX</a>
+    <a href="https://xyzleonn.github.io/">Portfolio</a>
+    · <a href="https://xyzleonn.github.io/photography/">Photography</a>
+    · <a href="https://xyzleonn.github.io/vibecoding/">Vibecoding</a>
+    · <a href="https://xyzleonn.github.io/gfx/">GFX</a>
   </p>
 
   <p><strong>Design-minded · Frontend-focused · Always curious</strong></p>
