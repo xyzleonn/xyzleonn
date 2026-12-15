@@ -29,9 +29,9 @@ My interests move between interface design, frontend development, photography, a
       <sub>Product design · React · TypeScript</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/xyzleonn/interface-lab">Interface Lab ↗</a></h3>
-      <p>A playground for themes, tokens, and reusable UI.</p>
-      <sub>UI systems · Experiments · TypeScript</sub>
+      <h3><a href="https://github.com/xyzleonn/zugweise">Zugweise ↗</a></h3>
+      <p>A minimalist chess trainer with an interactive coach. Free, no account needed.</p>
+      <sub>React · TypeScript · Stockfish WASM · <a href="https://zugweise.pages.dev">Play live ↗</a></sub>
     </td>
   </tr>
 </table>
