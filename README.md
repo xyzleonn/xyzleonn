@@ -4,7 +4,6 @@
   <p>
     <a href="https://xyzleonn.github.io/">Portfolio</a> ·
     <a href="https://xyzleonn.github.io/photography/">Photography</a> ·
-    <a href="https://xyzleonn.github.io/vibecoding/">Vibecoding</a> ·
     <a href="https://xyzleonn.github.io/gfx/">GFX</a> ·
     <a href="https://discord.com/users/903244927503331348">Discord</a>
   </p>
