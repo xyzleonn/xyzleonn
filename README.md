@@ -1,53 +1,59 @@
 <div align="center">
-  <img src="assets/portfolio-cover.svg" alt="Leon — creative developer in Cologne" width="100%" />
+  <a href="https://xyzleonn.github.io/"><img src="assets/portfolio-cover.svg" alt="Leon, creative developer in Cologne" width="100%" /></a>
 
   <p>
-    <a href="https://xyzleonn.github.io/">Portfolio</a>
-    · <a href="https://xyzleonn.github.io/photography/">Photography</a>
-    · <a href="https://xyzleonn.github.io/vibecoding/">Vibecoding</a>
-    · <a href="https://xyzleonn.github.io/gfx/">GFX</a>
+    <a href="https://xyzleonn.github.io/">Portfolio</a> ·
+    <a href="https://xyzleonn.github.io/photography/">Photography</a> ·
+    <a href="https://xyzleonn.github.io/vibecoding/">Vibecoding</a> ·
+    <a href="https://xyzleonn.github.io/gfx/">GFX</a> ·
+    <a href="https://discord.com/users/903244927503331348">Discord</a>
   </p>
-
-  <p><strong>Design-minded · Frontend-focused · Always curious</strong></p>
 </div>
 
----
+I’m **Leon**, a creative developer in Cologne. I care about how software feels as much as how it works, from the first sketch to the smallest interaction.
 
-## A little about me
+## Showcase
 
-I’m **Leon**, a creative developer based in Cologne. I care about how software feels as much as how it works — from the first sketch to the smallest interaction.
+<a href="https://github.com/xyzleonn/kinovault"><img src="assets/projects/kinovault.svg" alt="KinoVault on desktop and iPhone" width="100%" /></a>
 
-My interests move between interface design, frontend development, photography, and visual experiments. I like learning by making, and making things that are genuinely useful.
-
-## Selected work
+<p align="center">
+  <a href="https://app.kinovault.workers.dev"><strong>Open web app ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/kinovault/releases/latest">Download</a> ·
+  <a href="https://github.com/xyzleonn/kinovault">Source</a><br />
+  <sub>TypeScript · React · Electron · Capacitor · Cloudflare Workers</sub>
+</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/xyzleonn/kinovault">KinoVault ↗</a></h3>
-      <p>A home for your next favorite film, series, or anime.</p>
-      <sub>Product design · React · TypeScript</sub>
+      <a href="https://github.com/xyzleonn/threadgate"><img src="assets/projects/threadgate.svg" alt="Threadgate Mac app overview" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/threadgate">Threadgate</a></h3>
+      <p>My own VPN: a hardened WireGuard server, a web panel and a native Mac app with a kill switch.</p>
+      <sub>Go · Swift · Svelte · WireGuard</sub><br />
+      <a href="https://github.com/xyzleonn/threadgate">Source ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/xyzleonn/zugweise">Zugweise ↗</a></h3>
-      <p>A minimalist chess trainer with an interactive coach. Free, no account needed.</p>
-      <sub>React · TypeScript · Stockfish WASM · <a href="https://zugweise.pages.dev">Play live ↗</a></sub>
+      <a href="https://zugweise.pages.dev"><img src="assets/projects/zugweise.svg" alt="Zugweise chess trainer with coach" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/zugweise">Zugweise</a></h3>
+      <p>A calm chess trainer with a coach, lessons and a mistake archive. Free, no account, German UI.</p>
+      <sub>TypeScript · React · Stockfish WASM</sub><br />
+      <a href="https://zugweise.pages.dev">Play live ↗</a> · <a href="https://github.com/xyzleonn/zugweise">Source</a>
     </td>
   </tr>
 </table>
 
-## Things I enjoy
+## Toolbox
 
-`Interface design` &nbsp; `Frontend` &nbsp; `Creative coding` &nbsp; `Photography` &nbsp; `Visual design`
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,svelte,vite,css,go,swift,electron,nodejs,cloudflare,figma&theme=dark&perline=12" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Swift, Electron, Node.js, Cloudflare and Figma" />
+</p>
+
+## Stats
+
+<img src="assets/stats/overview.svg" alt="Contributions, public projects, releases and downloads" width="100%" />
+<img src="assets/stats/activity.svg" alt="Contributions over the last 30 days" width="100%" />
+<img src="assets/stats/languages.svg" alt="Languages across public projects" width="100%" />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,css,nodejs&theme=dark" alt="TypeScript, JavaScript, React, Vite, CSS, and Node.js" />
-</div>
-
-## Find me
-
-[GitHub](https://github.com/xyzleonn) · [Portfolio](https://xyzleonn.github.io/) · [Discord](https://discord.com/users/903244927503331348) · `sovair`
-
-<div align="center">
-  <sub>Made with curiosity in Cologne.</sub>
+  <sub>Stats refresh daily from the GitHub API · Made with curiosity in Cologne</sub>
 </div>
