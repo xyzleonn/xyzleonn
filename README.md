@@ -25,12 +25,21 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/xyzleonn/threadgate"><img src="assets/projects/threadgate.svg" alt="Threadgate Mac app overview" width="100%" /></a>
+      <a href="https://tageslage.pages.dev"><img src="assets/projects/tageslage.svg" alt="tageslage. daily briefing app" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/tageslage">tageslage.</a></h3>
+      <p>A personal newspaper: morning and evening briefings, every claim linked to its source, topic monitoring. Works without an API key.</p>
+      <sub>Next.js · React · TypeScript · Cloudflare Workers · Postgres</sub><br />
+      <a href="https://tageslage.pages.dev">Open live ↗</a> · <a href="https://github.com/xyzleonn/tageslage">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/xyzleonn/threadgate"><img src="assets/projects/threadgate.svg" alt="Threadgate Mac app: overview and connection" width="100%" /></a>
       <h3><a href="https://github.com/xyzleonn/threadgate">Threadgate</a></h3>
       <p>My own VPN: a hardened WireGuard server, a web panel and a native Mac app with a kill switch.</p>
       <sub>Go · Swift · Svelte · WireGuard</sub><br />
       <a href="https://github.com/xyzleonn/threadgate">Source ↗</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://zugweise.pages.dev"><img src="assets/projects/zugweise.svg" alt="Zugweise chess trainer with coach" width="100%" /></a>
       <h3><a href="https://github.com/xyzleonn/zugweise">Zugweise</a></h3>
@@ -38,13 +47,19 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
       <sub>TypeScript · React · Stockfish WASM</sub><br />
       <a href="https://zugweise.pages.dev">Play live ↗</a> · <a href="https://github.com/xyzleonn/zugweise">Source</a>
     </td>
+    <td width="50%" valign="top">
+      <h3>More</h3>
+      <p><a href="https://github.com/xyzleonn/gatewatch"><strong>Gatewatch</strong></a><br />Read-only terminal cockpit for the Threadgate server.</p>
+      <p><a href="https://github.com/xyzleonn/interface-lab"><strong>Interface Lab</strong></a><br />My personal UI experimentation playground.</p>
+      <p><a href="https://xyzleonn.github.io/"><strong>Portfolio</strong></a><br />Photography, GFX and the rest of my work.</p>
+    </td>
   </tr>
 </table>
 
 ## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,svelte,vite,css,go,swift,electron,nodejs,cloudflare,figma&theme=dark&perline=12" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Swift, Electron, Node.js, Cloudflare and Figma" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,vite,css,go,swift,electron,nodejs,postgres,cloudflare,figma&theme=dark&perline=14" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Swift, Electron, Node.js, Cloudflare, Figma, Next.js and PostgreSQL" />
 </p>
 
 ## Stats
