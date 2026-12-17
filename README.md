@@ -49,6 +49,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
     </td>
     <td width="50%" valign="top">
       <h3>More</h3>
+      <p><a href="https://github.com/xyzleonn/discordbar"><strong>DiscordBar</strong></a><br />Menu bar app that controls the Discord client over its local RPC: mute, deafen, leave calls and see pings.</p>
       <p><a href="https://github.com/xyzleonn/gatewatch"><strong>Gatewatch</strong></a><br />Read-only terminal cockpit for the Threadgate server.</p>
       <p><a href="https://github.com/xyzleonn/interface-lab"><strong>Interface Lab</strong></a><br />My personal UI experimentation playground.</p>
       <p><a href="https://xyzleonn.github.io/"><strong>Portfolio</strong></a><br />Photography, GFX and the rest of my work.</p>
