@@ -7,19 +7,23 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
 
 jobs:
   stats:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - run: python3 scripts/stats.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit changed cards
-        run: |
-          git diff --quiet -- assets/stats && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh profile stats" -- assets/stats
-          git push
+      - name: Verify and publish changed cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish-stats.sh

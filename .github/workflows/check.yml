@@ -2,6 +2,7 @@ name: Check
 
 on:
   pull_request:
+  workflow_dispatch:
   push:
     branches: [main, master]
 
@@ -18,6 +19,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: bash -n scripts/publish-stats.sh
       - run: python3 -c "import ast, pathlib; ast.parse(pathlib.Path('scripts/stats.py').read_text())"
 
   secrets:
