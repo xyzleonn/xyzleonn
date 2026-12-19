@@ -64,7 +64,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 ## Toolbox
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,vite,css,go,swift,electron,nodejs,postgres,cloudflare,figma&theme=dark&perline=14" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,vite,css,go,swift,electron,nodejs,postgres,cloudflare,figma&theme=light&perline=14" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Swift, Electron, Node.js, Cloudflare, Figma, Next.js and PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cvite%2Ccss%2Cgo%2Cswift%2Celectron%2Cnodejs%2Cpostgres%2Ccloudflare%2Cfigma&amp;theme=dark&amp;perline=14" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,vite,css,go,swift,electron,nodejs,postgres,cloudflare,figma&theme=light&perline=14" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Swift, Electron, Node.js, Cloudflare, Figma, Next.js and PostgreSQL" /></picture>
 </p>
 
 ## Stats
