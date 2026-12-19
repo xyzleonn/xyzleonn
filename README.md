@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://xyzleonn.github.io/"><img src="assets/portfolio-cover.svg" alt="Leon, creative developer in Cologne" width="100%" /></a>
+  <a href="https://sovair.xyz/en/"><img src="assets/portfolio-cover.svg" alt="Leon, creative developer in Cologne" width="100%" /></a>
 
   <p>
-    <a href="https://xyzleonn.github.io/">Portfolio</a> ·
+    <a href="https://sovair.xyz/en/"><strong>Portfolio</strong></a> ·
     <a href="https://xyzleonn.github.io/photography/">Photography</a> ·
     <a href="https://xyzleonn.github.io/gfx/">GFX</a> ·
     <a href="https://discord.com/users/903244927503331348">Discord</a>
@@ -49,10 +49,10 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
     </td>
     <td width="50%" valign="top">
       <h3>More</h3>
+      <p><a href="https://sovair.xyz/en/"><strong>Portfolio</strong></a><br />My new site at sovair.xyz: case studies for all four projects above and a live GitHub feed, in German and English. Built with Astro, React and Cloudflare Pages.</p>
       <p><a href="https://github.com/xyzleonn/discordbar"><strong>DiscordBar</strong></a><br />Menu bar app that controls the Discord client over its local RPC: mute, deafen, leave calls and see pings.</p>
       <p><a href="https://github.com/xyzleonn/gatewatch"><strong>Gatewatch</strong></a><br />Read-only terminal cockpit for the Threadgate server.</p>
       <p><a href="https://github.com/xyzleonn/interface-lab"><strong>Interface Lab</strong></a><br />My personal UI experimentation playground.</p>
-      <p><a href="https://xyzleonn.github.io/"><strong>Portfolio</strong></a><br />Photography, GFX and the rest of my work.</p>
     </td>
   </tr>
 </table>
