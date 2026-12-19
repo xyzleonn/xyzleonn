@@ -1,10 +1,8 @@
 <div align="center">
-  <a href="https://sovair.xyz/en/"><img src="assets/portfolio-cover.svg" alt="Leon, creative developer in Cologne" width="100%" /></a>
+  <a href="https://sovair.xyz/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-cover-dark.svg" /><img src="assets/portfolio-cover-light.svg" alt="Leon. I build apps that feel good to use. Frontend developer and interface designer in Cologne." width="100%" /></picture></a>
 
   <p>
     <a href="https://sovair.xyz/en/"><strong>Portfolio</strong></a> ·
-    <a href="https://xyzleonn.github.io/photography/">Photography</a> ·
-    <a href="https://xyzleonn.github.io/gfx/">GFX</a> ·
     <a href="https://discord.com/users/903244927503331348">Discord</a>
   </p>
 </div>
