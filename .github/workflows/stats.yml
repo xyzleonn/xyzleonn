@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
-  checks: read
 
 concurrency:
   group: profile-stats
@@ -24,7 +22,5 @@ jobs:
       - run: python3 scripts/stats.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Verify and publish changed cards
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Publish changed cards
         run: bash scripts/publish-stats.sh

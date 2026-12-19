@@ -69,9 +69,9 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 
 ## Stats
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/overview-dark.svg" /><img src="assets/stats/overview-light.svg" alt="Contributions, public projects, releases and downloads" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg" /><img src="assets/stats/activity-light.svg" alt="Contributions over the last 30 days" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg" /><img src="assets/stats/languages-light.svg" alt="Languages across public projects" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyzleonn/xyzleonn/profile-stats/overview-dark.svg" /><img src="https://raw.githubusercontent.com/xyzleonn/xyzleonn/profile-stats/overview-light.svg" alt="Contributions, public projects, releases and downloads" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyzleonn/xyzleonn/profile-stats/activity-dark.svg" /><img src="https://raw.githubusercontent.com/xyzleonn/xyzleonn/profile-stats/activity-light.svg" alt="Contributions over the last 30 days" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyzleonn/xyzleonn/profile-stats/languages-dark.svg" /><img src="https://raw.githubusercontent.com/xyzleonn/xyzleonn/profile-stats/languages-light.svg" alt="Languages across public projects" width="100%" /></picture>
 
 <div align="center">
   <sub>Stats refresh daily from the GitHub API · Made with curiosity in Cologne</sub>
