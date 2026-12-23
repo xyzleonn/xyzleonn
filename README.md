@@ -20,6 +20,17 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
   <sub>TypeScript · React · Electron · Capacitor · Cloudflare Workers</sub>
 </p>
 
+<a href="https://github.com/xyzleonn/neunlicht-download"><img src="assets/projects/neunlicht.svg" alt="Neunlicht: a white cat with a burning tail sits before a giant candle snuffer, next to nine street lamps" width="100%" /></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/neunlicht-download">Neunlicht</a></h3>
+<p align="center">A pixel art roguelike: a small cat shoots her own sparks, calls them back and brings the light home, across three worlds. Prototype, German UI.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest"><strong>Download ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/neunlicht-download">About the game</a><br />
+  <sub>JavaScript · Canvas · WebGL · Tauri · Windows, Linux, browser</sub>
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
