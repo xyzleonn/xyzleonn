@@ -23,12 +23,23 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 <a href="https://github.com/xyzleonn/neunlicht-download"><img src="assets/projects/neunlicht.svg" alt="Neunlicht: a white cat with a burning tail sits before a giant candle snuffer, next to nine street lamps" width="100%" /></a>
 
 <h3 align="center"><a href="https://github.com/xyzleonn/neunlicht-download">Neunlicht</a></h3>
-<p align="center">A pixel art roguelike: a small cat shoots her own sparks, calls them back and brings the light home, across three worlds. Prototype, German UI.</p>
+<p align="center">A pixel art roguelike: a small cat shoots her own sparks, calls them back and brings the light home, across five worlds. Prototype, in German and English.</p>
 
 <p align="center">
   <a href="https://github.com/xyzleonn/neunlicht-download/releases/latest"><strong>Download ↗</strong></a> ·
   <a href="https://github.com/xyzleonn/neunlicht-download">About the game</a><br />
   <sub>JavaScript · Canvas · WebGL · Tauri · Windows, Linux, browser</sub>
+</p>
+
+<a href="https://github.com/xyzleonn/hyprland-rice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/hyprland-rice-dark.svg" /><img src="assets/projects/hyprland-rice-light.svg" alt="hyprland-rice: Linux desktop with fastfetch, a visualizer, the launcher and the dashboard" width="100%" /></picture></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/hyprland-rice">hyprland-rice</a></h3>
+<p align="center">My Linux desktop, ready to install: bar, launcher, panels and settings built from scratch, with colors from your wallpaper or one of four themes.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/hyprland-rice#einrichten"><strong>Install ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/hyprland-rice">Source</a><br />
+  <sub>Hyprland · Quickshell · QML · Lua · CachyOS</sub>
 </p>
 
 <table>
@@ -43,7 +54,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
     <td width="50%" valign="top">
       <a href="https://github.com/xyzleonn/threadgate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/threadgate-dark.svg" /><img src="assets/projects/threadgate-light.svg" alt="Threadgate Mac app: overview and connection" width="100%" /></picture></a>
       <h3><a href="https://github.com/xyzleonn/threadgate">Threadgate</a></h3>
-      <p>My own VPN: a hardened WireGuard server, a web panel and a native Mac app with a kill switch.</p>
+      <p>My own VPN: a hardened WireGuard server, a web panel, a native Mac app and a CachyOS client, both with a kill switch.</p>
       <sub>Go · Swift · Svelte · WireGuard</sub><br />
       <a href="https://github.com/xyzleonn/threadgate">Source ↗</a>
     </td>
@@ -52,14 +63,14 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
     <td width="50%" valign="top">
       <a href="https://zugweise.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/zugweise-dark.svg" /><img src="assets/projects/zugweise-light.svg" alt="Zugweise chess trainer with coach" width="100%" /></picture></a>
       <h3><a href="https://github.com/xyzleonn/zugweise">Zugweise</a></h3>
-      <p>A calm chess trainer with a coach, lessons and a mistake archive. Free, no account, German UI.</p>
+      <p>A calm chess trainer with a coach, lessons, a daily set of eight exercises and a mistake archive. Free, no account, German UI.</p>
       <sub>TypeScript · React · Stockfish WASM</sub><br />
       <a href="https://zugweise.pages.dev">Play live ↗</a> · <a href="https://github.com/xyzleonn/zugweise">Source</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://sovair.xyz/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.svg" /><img src="assets/projects/portfolio-light.svg" alt="Portfolio at sovair.xyz" width="100%" /></picture></a>
       <h3><a href="https://sovair.xyz/en/">Portfolio</a></h3>
-      <p>My new site: case studies for all four projects and a live GitHub feed, in German and English.</p>
+      <p>My new site: case studies for KinoVault, tageslage., Zugweise and Threadgate, plus a live GitHub feed, in German and English.</p>
       <sub>Astro · React · TypeScript · Cloudflare Pages</sub><br />
       <a href="https://sovair.xyz/en/">Visit sovair.xyz ↗</a>
     </td>
@@ -75,7 +86,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 ## Toolbox
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cvite%2Ccss%2Cgo%2Cswift%2Celectron%2Cnodejs%2Cpostgres%2Ccloudflare%2Cfigma&amp;theme=dark&amp;perline=14" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,vite,css,go,swift,electron,nodejs,postgres,cloudflare,figma&theme=light&perline=14" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Swift, Electron, Node.js, Cloudflare, Figma, Next.js and PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cvite%2Ccss%2Cgo%2Crust%2Cswift%2Clua%2Cqt%2Celectron%2Cnodejs%2Cpostgres%2Ccloudflare%2Cfigma%2Clinux&amp;theme=dark&amp;perline=9" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,vite,css,go,rust,swift,lua,qt,electron,nodejs,postgres,cloudflare,figma,linux&theme=light&perline=9" alt="TypeScript, JavaScript, React, Svelte, Vite, CSS, Go, Rust, Swift, Lua, Qt, Electron, Node.js, Cloudflare, Figma, Linux, Next.js and PostgreSQL" /></picture>
 </p>
 
 ## Stats
