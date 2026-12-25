@@ -31,7 +31,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
   <sub>JavaScript · Canvas · WebGL · Tauri · Windows, Linux, browser</sub>
 </p>
 
-<a href="https://github.com/xyzleonn/hyprland-rice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/hyprland-rice-dark.svg" /><img src="assets/projects/hyprland-rice-light.svg" alt="hyprland-rice: a Linux desktop at dusk, in front of its pixel meadow and Kawaii XP themes" width="100%" /></picture></a>
+<a href="https://github.com/xyzleonn/hyprland-rice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/hyprland-rice-dark.svg" /><img src="assets/projects/hyprland-rice-light.svg" alt="hyprland-rice: Linux desktop with fastfetch, a visualizer, the launcher and the dashboard" width="100%" /></picture></a>
 
 <h3 align="center"><a href="https://github.com/xyzleonn/hyprland-rice">hyprland-rice</a></h3>
 <p align="center">My Linux desktop, ready to install: bar, launcher, panels and settings built from scratch, with colors from your wallpaper or one of four themes.</p>
