@@ -70,7 +70,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
     <td width="50%" valign="top">
       <a href="https://sovair.xyz/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/portfolio-dark.svg" /><img src="assets/projects/portfolio-light.svg" alt="Portfolio at sovair.xyz" width="100%" /></picture></a>
       <h3><a href="https://sovair.xyz/en/">Portfolio</a></h3>
-      <p>My new site: case studies for KinoVault, tageslage., Zugweise and Threadgate, plus a live GitHub feed, in German and English.</p>
+      <p>My new site: case studies for KinoVault, tageslage., Zugweise, Threadgate, hyprland-rice and Neunlicht, plus a live GitHub feed, in German and English.</p>
       <sub>Astro · React · TypeScript · Cloudflare Pages</sub><br />
       <a href="https://sovair.xyz/en/">Visit sovair.xyz ↗</a>
     </td>
