@@ -37,7 +37,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 <p align="center">My Linux desktop, ready to install: bar, launcher, panels and settings built from scratch, with colors from your wallpaper or one of four themes.</p>
 
 <p align="center">
-  <a href="https://github.com/xyzleonn/hyprland-rice#einrichten"><strong>Install ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/hyprland-rice#install"><strong>Install ↗</strong></a> ·
   <a href="https://github.com/xyzleonn/hyprland-rice">Source</a><br />
   <sub>Hyprland · Quickshell · QML · Lua · CachyOS</sub>
 </p>
@@ -79,6 +79,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 
 ## More
 
+- [**blood-dotfiles**](https://github.com/xyzleonn/blood-dotfiles): standalone print-inspired Blood desktop rice for Hyprland + Quickshell (0px, `#dc1f3a`, 106 custom SVG icons).
 - [**DiscordBar**](https://github.com/xyzleonn/discordbar): menu bar app that controls the Discord client over its local RPC. Mute, deafen, leave calls and see pings.
 - [**Gatewatch**](https://github.com/xyzleonn/gatewatch): read-only terminal cockpit for the Threadgate server.
 - [**Interface Lab**](https://github.com/xyzleonn/interface-lab): my personal UI experimentation playground.
