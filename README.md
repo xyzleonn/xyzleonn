@@ -42,6 +42,29 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
   <sub>Hyprland · Quickshell · QML · Lua · CachyOS</sub>
 </p>
 
+<a href="https://github.com/xyzleonn/blood-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/blood-dotfiles-dark.svg" /><img src="assets/projects/blood-dotfiles-light.svg" alt="blood-dotfiles: standalone Blood desktop rice for Hyprland and Quickshell with animated widgets and 106 custom SVG icons" width="100%" /></picture></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/blood-dotfiles">blood-dotfiles</a></h3>
+<p align="center">A standalone print-inspired Blood rice for Hyprland and Quickshell: near-black ground, sharp <code>0px</code> corners, hairline crop marks, 12 animated widgets and 106 custom SVG icons.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/blood-dotfiles#readme"><strong>Install ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/blood-dotfiles">Source</a><br />
+  <sub>Hyprland · Quickshell · QML · Lua · SVG · CachyOS</sub>
+</p>
+
+<a href="https://github.com/xyzleonn/hemo-chan-and-friends"><img src="https://raw.githubusercontent.com/xyzleonn/hemo-chan-and-friends/main/banners/hemo-chan-and-friends-typing.svg" alt="Hemo-chan and Friends: six cute blood-cell mascot stickers under a playful pastel bubble-font banner" width="100%" /></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/hemo-chan-and-friends">Hemo-chan &amp; Friends</a></h3>
+<p align="center">A free-to-use (CC0) crew of six blood-cell vector mascots and a custom Hemo Bubble font, built with crisp die-cut sticker outlines and a reusable art-style skill anyone can customize.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/hemo-chan-and-friends"><strong>Explore SVGs &amp; PNGs ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/hemo-chan-and-friends/blob/main/font/hemo-bubble-specimen.png">Font</a> ·
+  <a href="https://github.com/xyzleonn/hemo-chan-and-friends/blob/main/skills/hemo-sticker-style/SKILL.md">Art-Style Skill</a><br />
+  <sub>SVG · PNG · Python · CC0 1.0 · Public Domain</sub>
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
