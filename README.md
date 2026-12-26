@@ -42,6 +42,17 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
   <sub>Hyprland · Quickshell · QML · Lua · CachyOS</sub>
 </p>
 
+<a href="https://github.com/xyzleonn/blood-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/blood-dotfiles-dark.svg" /><img src="assets/projects/blood-dotfiles-light.svg" alt="blood-dotfiles: standalone Blood desktop rice for Hyprland and Quickshell with animated widgets and 106 custom SVG icons" width="100%" /></picture></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/blood-dotfiles">blood-dotfiles</a></h3>
+<p align="center">A standalone print-inspired Blood rice for Hyprland and Quickshell: near-black ground, sharp <code>0px</code> corners, hairline crop marks, 12 animated widgets and 106 custom SVG icons.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/blood-dotfiles#readme"><strong>Install ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/blood-dotfiles">Source</a><br />
+  <sub>Hyprland · Quickshell · QML · Lua · SVG · CachyOS</sub>
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
