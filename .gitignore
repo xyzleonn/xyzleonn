@@ -1,2 +1,9 @@
 # Generated daily, published to the profile-stats branch
 assets/stats/
+
+# Python / OS / local files
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.log
