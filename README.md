@@ -48,7 +48,7 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 <p align="center">A standalone print-inspired Blood rice for Hyprland and Quickshell: near-black ground, sharp <code>0px</code> corners, hairline crop marks, 12 animated widgets and 106 custom SVG icons.</p>
 
 <p align="center">
-  <a href="https://github.com/xyzleonn/blood-dotfiles#readme"><strong>Install ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/blood-dotfiles#install"><strong>Install ↗</strong></a> ·
   <a href="https://github.com/xyzleonn/blood-dotfiles">Source</a><br />
   <sub>Hyprland · Quickshell · QML · Lua · SVG · CachyOS</sub>
 </p>
