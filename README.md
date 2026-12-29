@@ -11,6 +11,64 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 
 ## Showcase
 
+<a href="https://github.com/xyzleonn/vell"><img src="https://raw.githubusercontent.com/xyzleonn/vell/main/assets/vell-night.webp" alt="Vell desktop workspace for coding with agents on macOS and Linux" width="100%" /></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/vell">Vell</a></h3>
+<p align="center">A desktop workspace for coding with agents on macOS and Linux: parallel chats, diffs, a terminal, a browser and interactive previews beside your code.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/vell#macos"><strong>Build for macOS ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/vell#linux">Build for Linux</a> ·
+  <a href="https://github.com/xyzleonn/vell">Source</a><br />
+  <sub>Blood · C · AppKit · GTK · WebKit · JavaScript</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/xyzleonn/artery"><img src="https://raw.githubusercontent.com/xyzleonn/artery/main/assets/hero.svg" alt="Artery: sharp Linux file explorer written in Blood" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/artery">Artery</a></h3>
+      <p>A sharp Linux file explorer written in Blood: Finder-style layout with tabs, four views, Quick Look, preview, trash and undo.</p>
+      <sub>Blood · wgpu · Wayland · Linux</sub><br />
+      <a href="https://github.com/xyzleonn/artery">Source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/xyzleonn/iris"><img src="https://raw.githubusercontent.com/xyzleonn/iris/main/assets/hero.svg" alt="Iris: sharp Linux image, PDF and document viewer with vector markup written in Blood" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/iris">Iris</a></h3>
+      <p>A sharp Linux image, PDF and document viewer with non-destructive vector markup written in Blood, built as a companion to Artery.</p>
+      <sub>Blood · wgpu · Wayland · Linux</sub><br />
+      <a href="https://github.com/xyzleonn/iris">Source ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/xyzleonn/scar"><img src="https://raw.githubusercontent.com/xyzleonn/scar/main/assets/hero.svg" alt="Scar: local-first Markdown notes app with a Blood CLI core and Qt6 window" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/scar">Scar</a></h3>
+      <p>Local-first Markdown notes in project folders: a Blood CLI core for humans and coding agents with a Blood-styled C++/Qt6 desktop window.</p>
+      <sub>Blood · C++ · Qt6 · Markdown</sub><br />
+      <a href="https://github.com/xyzleonn/scar">Source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/xyzleonn/bloodline"><img src="https://raw.githubusercontent.com/xyzleonn/bloodline/main/assets/hero.svg" alt="Bloodline: Linux AI coding workbench built in Blood" width="100%" /></a>
+      <h3><a href="https://github.com/xyzleonn/bloodline">Bloodline</a></h3>
+      <p>Sharp Linux AI coding workbench built in Blood: multi-provider agents, live quota telemetry, Swarm squads, Prompt Dictionary and Voice-to-Text.</p>
+      <sub>Blood · C · GTK3 · WebKitGTK · Linux</sub><br />
+      <a href="https://github.com/xyzleonn/bloodline">Source ↗</a>
+    </td>
+  </tr>
+</table>
+
+<a href="https://github.com/xyzleonn/gear"><img src="https://raw.githubusercontent.com/xyzleonn/gear/main/docs/img/banner.png" alt="gear: terminal dashboard for keyboard, mouse, PC lighting, and AirPods on Linux" width="100%" /></a>
+
+<h3 align="center"><a href="https://github.com/xyzleonn/gear">gear</a></h3>
+<p align="center">A terminal dashboard for keyboard, mouse, PC lighting, AirPods and USB drives on Linux — works in the TUI or as single CLI commands for hotkeys.</p>
+
+<p align="center">
+  <a href="https://github.com/xyzleonn/gear#setup"><strong>Setup ↗</strong></a> ·
+  <a href="https://github.com/xyzleonn/gear">Source</a><br />
+  <sub>Go · Bubble Tea · Linux · Bluetooth</sub>
+</p>
+
 <a href="https://github.com/xyzleonn/kinovault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/kinovault-dark.svg" /><img src="assets/projects/kinovault-light.svg" alt="KinoVault on desktop and iPhone" width="100%" /></picture></a>
 
 <p align="center">
@@ -102,7 +160,6 @@ I’m **Leon**, a creative developer in Cologne. I care about how software feels
 
 ## More
 
-- [**blood-dotfiles**](https://github.com/xyzleonn/blood-dotfiles): standalone print-inspired Blood desktop rice for Hyprland + Quickshell (0px, `#dc1f3a`, 106 custom SVG icons).
 - [**DiscordBar**](https://github.com/xyzleonn/discordbar): menu bar app that controls the Discord client over its local RPC. Mute, deafen, leave calls and see pings.
 - [**Gatewatch**](https://github.com/xyzleonn/gatewatch): read-only terminal cockpit for the Threadgate server.
 - [**Interface Lab**](https://github.com/xyzleonn/interface-lab): my personal UI experimentation playground.
